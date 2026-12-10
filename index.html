@@ -101,7 +101,7 @@ svg{width:20px;height:20px}
 .form-field{margin-bottom:13px}.form-field label{display:block;font-size:11px;font-weight:900;color:#71408f;margin-bottom:5px}.form-input{width:100%;border:1px solid #ead6f2;border-radius:13px;background:#fffaff;padding:11px 12px;color:#643184;font-size:11px}.form-input::placeholder{color:#ad91bb}.form-input:focus{border-color:#b96dd4;outline:0;box-shadow:0 0 0 3px #f3e1f9}textarea.form-input{min-height:80px;resize:vertical}
 .upload-area{border:2px dashed #dfc1ed;border-radius:15px;background:#fff7ff;min-height:105px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;text-align:center;gap:4px;color:#9453bb}.upload-area svg{width:27px;height:27px}.upload-area strong{font-size:10px}.upload-area span{font-size:9px;color:#9b7ba9}.upload-area input{max-width:210px;font-size:9px}.preview-photo{max-width:160px;max-height:150px;object-fit:cover;border-radius:12px;margin-top:8px}
 .form-buttons{display:flex;gap:9px;margin-top:14px}.form-buttons button{flex:1}.cancel-btn{border:1px solid #e6caef;border-radius:14px;background:#fff6ff;color:#8246a5;padding:11px;font-size:11px;font-weight:900}.save-btn{border:0;border-radius:14px;background:linear-gradient(110deg,#a34ecb,#bd5fc9);color:white;padding:11px;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;gap:7px}
-
+  
 /* 13. MODALS, TOASTS AND EMPTY STATES */
 .modal-backdrop{display:none;position:fixed;inset:0;background:#32123f70;z-index:80;align-items:center;justify-content:center;padding:14px}.modal-backdrop.open{display:flex}.modal{width:min(450px,100%);background:#fffaff;border-radius:22px;padding:19px;max-height:90vh;overflow:auto;box-shadow:0 20px 50px #32123f30}.modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.modal-head h3{margin:0;font-size:17px;font-weight:900}.close-modal{border:0;border-radius:10px;background:#f2e3f8;color:#8044a5;width:34px;height:34px}.modal-buttons{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}.empty{padding:25px 8px;text-align:center;color:#a181b2;font-size:10px}.empty svg{display:block;margin:0 auto 8px;color:#b37aca}.empty strong{display:block;color:#79439b;font-size:12px;margin-bottom:3px}.toast{position:fixed;z-index:100;bottom:20px;right:20px;background:#6e3594;color:#fff;padding:12px 16px;border-radius:13px;font-size:11px;box-shadow:0 8px 22px #53247d35;opacity:0;transform:translateY(12px);transition:.2s;pointer-events:none}.toast.visible{opacity:1;transform:translateY(0)}
   
@@ -127,7 +127,6 @@ body.dark .page-close{background:#4a2b5a;color:#f0d8ff}body.dark .date-pill{back
 /* 15. RESPONSIVE MOBILE */
 @media(max-width:800px){.sidebar{width:270px;transform:translateX(-110%);height:100dvh}.sidebar.open{transform:translateX(0)}.sidebar-overlay{position:fixed;inset:0;background:#2c103d65;z-index:29;opacity:0;pointer-events:none;transition:.2s}.sidebar-overlay.open{opacity:1;pointer-events:auto}.main{margin-left:0;padding:15px 12px 25px}.menu-toggle{display:grid;place-items:center}.topbar{margin-bottom:15px}.greeting{font-size:22px}.greeting-sub{font-size:10px}.sun-button{width:45px;height:45px}.stat-grid{gap:9px;margin-bottom:12px}.stat-card{min-height:88px;padding:10px;border-radius:19px;gap:8px}.stat-icon{width:43px;height:43px;flex-basis:43px}.stat-icon svg{width:21px;height:21px}.stat-caption{font-size:9px}.stat-value{font-size:22px}.panel{padding:12px;border-radius:20px}.panel-title-icon{width:31px;height:31px}.panel-title h2{font-size:14px}.panel-title p{font-size:8px}.primary-btn{padding:10px 9px;font-size:9px}.searchbox{height:40px}.searchbox input{font-size:10px}.filters{gap:5px}.filters select{padding:9px 6px;font-size:9px}.view-control button{width:31px;height:31px}.menu-item{grid-template-columns:65px minmax(0,1fr) auto;gap:7px;padding:9px 1px}.menu-photo,.photo-placeholder{width:65px;height:63px;border-radius:11px}.menu-name{font-size:10px}.menu-desc{font-size:8px}.pill{font-size:7px;padding:3px 5px}.menu-actions{gap:4px}.icon-btn{width:29px;height:29px}.icon-btn svg{width:14px;height:14px}.view-control{display:none}.category-row{padding:9px}.category-emoji{width:31px;font-size:21px}.category-name{font-size:11px}.status-page-title h2{font-size:16px}.status-item{grid-template-columns:57px minmax(0,1fr) auto;gap:7px}.status-item .menu-photo,.status-item .photo-placeholder{width:57px;height:56px}.toggle{width:48px;height:27px}.toggle:after{width:21px;height:21px}.toggle.is-on:after{transform:translateX(21px)}.form-card{padding:13px}.form-title h2{font-size:15px}}
 @media(max-width:380px){.main{padding-left:8px;padding-right:8px}.stat-card{padding:7px;gap:6px}.stat-icon{width:36px;height:36px;flex-basis:36px}.stat-value{font-size:20px}.menu-item{grid-template-columns:55px minmax(0,1fr) auto;gap:6px}.menu-photo,.photo-placeholder{width:55px;height:56px}.menu-actions{flex-direction:column}.menu-name{font-size:9px}.menu-desc{font-size:7px}}
-
 
 /* 44. CUSTOM DROPDOWN - ALA CHEFANA */
 .custom-select-ui{
@@ -371,6 +370,7 @@ body.dark .photo-upload-box .upload-subtitle {
   color: #c4a5d5;
 } 
 
+
 /* 47. FOTO MENU - MINIMALIS GALERI */
 .chefana-upload{
   position:relative !important;
@@ -477,6 +477,8 @@ body.dark .chefana-upload .upload-format{
   color:#c4a5d5 !important;
 }
   
+
+.field{display:block;width:100%;margin:6px 0 12px;padding:11px 12px;border:1px solid #ead6f4;border-radius:12px;background:#fffaff;color:#54247c;font:inherit;font-size:13px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.panel h3{margin:5px 0 12px;color:#6e3594;font-size:15px}@media(max-width:600px){.form-grid{grid-template-columns:1fr}}
 </style>
 <style>
 #adminLinkGate{min-height:100vh;display:none;align-items:center;justify-content:center;padding:24px;background:linear-gradient(135deg,#f1c9ff,#f9dcff,#f4c8f7);font-family:Nunito,sans-serif;color:#54247c}
@@ -502,6 +504,9 @@ body.dark .chefana-upload .upload-format{
     <button class="nav-item active" data-page="dashboard"><i data-lucide="house"></i>Dashboard</button>
     <button class="nav-item" data-page="menus"><i data-lucide="utensils"></i>Kelola Menu</button>
     <button class="nav-item" data-page="categories"><i data-lucide="grid-2x2"></i>Kategori</button>
+    <button class="nav-item" data-page="hpp"><i data-lucide="calculator"></i>Kalkulator HPP</button>
+    <button class="nav-item" data-page="notes"><i data-lucide="notebook-pen"></i>Catatan</button>
+    <button class="nav-item" data-page="history"><i data-lucide="history"></i>Riwayat Perubahan</button>
     <button class="nav-item" data-page="settings"><i data-lucide="settings"></i>Pengaturan</button>
   </nav>
   <div class="sidebar-bottom">
@@ -542,6 +547,7 @@ body.dark .chefana-upload .upload-format{
 <!-- 20. MANAGE MENU PAGE -->
 <section class="page" id="page-menus"><div class="page-intro"><div><h2>Kelola Menu</h2><p>Semua menu Ala Chefana dalam satu halaman.</p></div><button class="page-close" onclick="goPage('dashboard')" aria-label="Kembali ke Dashboard"><i data-lucide="x"></i></button></div><div class="panel"><div class="panel-header"><div class="panel-title"><i class="panel-title-icon" data-lucide="concierge-bell"></i><div><h2>Daftar Menu</h2><p>Tambah, edit dan atur menu kamu.</p></div></div><button class="primary-btn" onclick="openAddMenu()"><i data-lucide="plus"></i>Tambah Menu</button></div><div class="searchbox"><i data-lucide="search"></i><input id="menuPageSearch" placeholder="Cari menu..." type="search"></div><div class="menu-list" id="manageMenuList"></div></div></section>
 
+
  
 <!-- 21. CATEGORY PAGE -->
 <section class="page" id="page-categories"><div class="page-intro"><div><h2>Kategori</h2><p>Kelola kategori menu kamu dengan mudah.</p></div><button class="page-close" onclick="goPage('dashboard')" aria-label="Kembali ke Dashboard"><i data-lucide="x"></i></button></div><div class="panel"><div class="panel-header"><div class="panel-title"><i class="panel-title-icon" data-lucide="folder"></i><div><h2>Kategori</h2><p>Atur kategori menu.</p></div></div><button class="primary-btn" onclick="openCategoryDialog()"><i data-lucide="plus"></i>Tambah Kategori</button></div><div class="searchbox"><i data-lucide="search"></i><input id="categorySearch" placeholder="Cari kategori..." type="search"></div><div class="category-list" id="categoryList"></div></div>
@@ -556,8 +562,33 @@ body.dark .chefana-upload .upload-format{
 <section class="page" id="page-soldout"><div class="panel"><div class="status-page-title"><span class="status-bubble sold"><i data-lucide="x"></i></span><div class="status-heading-copy"><h2>Menu Habis</h2><p>Atur status menu yang habis.</p></div><button class="page-close" onclick="goPage('dashboard')" aria-label="Kembali ke Dashboard"><i data-lucide="x"></i></button></div><div class="searchbox"><i data-lucide="search"></i><input id="soldSearch" placeholder="Cari menu..." type="search"></div><div id="soldList"></div></div></section>
 
   
-<!-- 24. SETTINGS PAGE PLACEHOLDER -->
-<section class="page" id="page-settings"><div class="page-intro"><h2>Pengaturan</h2><p>Konfigurasi admin akan ditambahkan di tahap akhir.</p></div><div class="panel"><p style="font-size:11px;line-height:1.8">Admin menggunakan link khusus tanpa PIN. Data menu dan kategori tersimpan di Appwrite.</p></div></section>
+<!-- SETTINGS + TOOLS -->
+<section class="page" id="page-settings">
+ <div class="page-intro"><h2>Pengaturan Toko & Website</h2><p>Informasi toko, kontak, media sosial, pembayaran dan tampilan customer.</p></div>
+ <div class="panel"><h3>Informasi Toko</h3><div class="form-grid">
+ <label>Nama toko<input id="setShopName" class="field" placeholder="Ala Chefana"></label>
+ <label>Nomor WhatsApp<input id="setWhatsApp" class="field" placeholder="08xxxxxxxxxx"></label>
+ <label>Alamat lokasi<textarea id="setAddress" class="field" rows="2" placeholder="Alamat lengkap toko"></textarea></label>
+ <label>Tautan Google Maps<input id="setMaps" class="field" placeholder="https://maps.google.com/..."></label>
+ <label>Instagram<input id="setInstagram" class="field" placeholder="https://instagram.com/..."></label>
+ <label>TikTok / media lain<input id="setSocial" class="field" placeholder="https://..."></label>
+ </div><button class="primary-btn" onclick="saveShopSettings()">Simpan Pengaturan Toko</button></div>
+ <div class="panel"><h3>QRIS Pembayaran</h3>
+ <p>Upload foto QRIS milik toko. Format JPG, PNG, atau WEBP.</p>
+ <div id="qrisEmpty" style="width:min(100%,300px);min-height:170px;margin:12px auto;border:2px dashed #d9b8e8;border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#8966a0;background:#fff8ff">Belum ada foto QRIS.<br>Pilih foto QRIS untuk menampilkannya di sini.</div>
+ <img id="qrisPreview" alt="Pratinjau QRIS" style="display:none;width:min(100%,300px);max-height:420px;object-fit:contain;margin:12px auto;border-radius:12px;background:white">
+ <input type="file" id="qrisFile" accept="image/png,image/jpeg,image/webp" onchange="previewQrisUpload()">
+ <button class="primary-btn" onclick="saveQrisImage()">Simpan Foto QRIS</button></div>
+ <div class="panel"><h3>Pengaturan Website Customer</h3><div class="form-grid">
+ <label>Teks sambutan<input id="setWelcome" class="field" placeholder="Selamat datang di Ala Chefana"></label>
+ <label>Pengumuman / catatan customer<textarea id="setAnnouncement" class="field" rows="3" placeholder="Informasi untuk pelanggan"></textarea></label>
+ <label><input type="checkbox" id="setShowSold"> Tampilkan menu habis dengan label HABIS</label>
+ </div><button class="primary-btn" onclick="saveCustomerSettings()">Simpan Pengaturan Customer</button>
+ <p style="font-size:11px;color:#8966a0">Catatan: pengaturan ini saat ini tersimpan di browser admin. Agar tampil dan tersimpan lintas perangkat di website customer, perlu endpoint/tabel pengaturan Appwrite dan perubahan pada HTML customer.</p></div>
+</section>
+<section class="page" id="page-hpp"><div class="page-intro"><h2>Kalkulator HPP</h2><p>Hitung biaya produksi dan simpan hasil perhitungan.</p></div><div class="panel"><label>Nama produk<input class="field" id="hppName" placeholder="Nama produk"></label><div class="form-grid"><label>Total biaya bahan (Rp)<input class="field" type="number" id="hppMaterial" min="0" value="0"></label><label>Biaya kemasan (Rp)<input class="field" type="number" id="hppPack" min="0" value="0"></label><label>Biaya lain (Rp)<input class="field" type="number" id="hppOther" min="0" value="0"></label><label>Jumlah hasil / porsi<input class="field" type="number" id="hppYield" min="1" value="1"></label><label>Harga jual per porsi (Rp)<input class="field" type="number" id="hppSell" min="0" value="0"></label></div><div id="hppResult" style="padding:14px;background:#f5e5fb;border-radius:14px;margin:12px 0;font-weight:800">HPP per porsi: Rp 0</div><button class="primary-btn" onclick="calculateHPP(true)">Hitung & Simpan</button><button class="primary-btn" style="background:#9462d8" onclick="calculateHPP(false)">Hitung saja</button></div><div class="panel"><h3>Hasil HPP Tersimpan</h3><div id="hppSavedList"></div></div></section>
+<section class="page" id="page-notes"><div class="page-intro"><h2>Catatan</h2><p>Simpan catatan operasional toko.</p></div><div class="panel"><textarea class="field" id="noteInput" rows="4" placeholder="Tulis catatan..."></textarea><button class="primary-btn" onclick="saveNote()">Simpan Catatan</button><div id="notesList" style="margin-top:12px"></div></div></section>
+<section class="page" id="page-history"><div class="page-intro"><h2>Riwayat Perubahan</h2><p>Catatan aktivitas yang dilakukan dari browser admin ini.</p></div><div class="panel"><button class="primary-btn" onclick="renderHistory()">Muat Ulang</button><div id="historyList" style="margin-top:12px"></div></div></section>
 </main>
 </div></div>
 
@@ -648,7 +679,6 @@ const SAMPLE_PRODUCTS=[
 let app={products:[],categories:[],theme:"light",layout:"rows"};
 let activePhoto="",confirmCallback=null,toastTimeout=null;
 
-  
 /* 29. JAVASCRIPT: STORAGE */
 function loadAppData(){app.products=[];app.categories=[];try{const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}");app.theme=saved.theme||"light";app.layout=saved.layout||"rows";}catch{}}
 function saveAppData(){localStorage.setItem(STORAGE_KEY,JSON.stringify({theme:app.theme,layout:app.layout}))}
@@ -731,19 +761,19 @@ if (menuFormElement) {
       const result=editingId?await appwriteRequest("updateProduct",{rowId:editingId,data:payload}):await appwriteRequest("createProduct",{data:payload});
       const saved=normalizeProduct(result.row||result);
       if(editingId) app.products=app.products.map(p=>p.id===editingId?saved:p); else app.products.unshift(saved);
-      closeMenuDialog();renderAll();showToast(editingId?"Menu diperbarui.":"Menu berhasil ditambahkan.");
+      closeMenuDialog();recordHistory(editingId?"Edit menu":"Tambah menu",product.name);renderAll();showToast(editingId?"Menu diperbarui.":"Menu berhasil ditambahkan.");
     }catch(err){showToast("Gagal menyimpan menu: "+err.message);}
   });
-}
+  }  
 
 /* 38. JAVASCRIPT: STATUS ON/OFF TOGGLE */
-async function changeStatus(id){const p=app.products.find(x=>x.id===id);if(!p)return;const next=p.status==="available"?"sold":"available";try{await appwriteRequest("updateProduct",{rowId:id,data:{nama:p.name,harga:Number(p.price),kategori:p.category,deskripsi:p.description||"",foto_produk:p.photo||"",status_stok:next==="available"}});p.status=next;renderAll();showToast(next==="available"?"Menu tersedia kembali.":"Menu ditandai habis.");}catch(err){showToast("Gagal mengubah status: "+err.message)}}
+async function changeStatus(id){const p=app.products.find(x=>x.id===id);if(!p)return;const next=p.status==="available"?"sold":"available";try{await appwriteRequest("updateProduct",{rowId:id,data:{nama:p.name,harga:Number(p.price),kategori:p.category,deskripsi:p.description||"",foto_produk:p.photo||"",status_stok:next==="available"}});p.status=next;recordHistory("Ubah stok",p.name+" → "+(next==="available"?"Tersedia":"Habis"));renderAll();showToast(next==="available"?"Menu tersedia kembali.":"Menu ditandai habis.");}catch(err){showToast("Gagal mengubah status: "+err.message)}}
 
   
 /* 39. JAVASCRIPT: CONFIRM DELETE */
 function askConfirm(title,message,callback){confirmCallback=callback;document.getElementById("confirmTitle").textContent=title;document.getElementById("confirmMessage").textContent=message;document.getElementById("confirmDialog").classList.add("open")}
 function confirmAction(ok){document.getElementById("confirmDialog").classList.remove("open");const callback=confirmCallback;confirmCallback=null;if(ok&&callback)callback()}
-function deleteMenu(id){askConfirm("Hapus menu?","Menu akan dihapus dari Appwrite.",async()=>{try{await appwriteRequest("deleteProduct",{rowId:id});app.products=app.products.filter(p=>p.id!==id);renderAll();showToast("Menu dihapus.")}catch(err){showToast("Gagal menghapus menu: "+err.message)}})}
+function deleteMenu(id){askConfirm("Hapus menu?","Menu akan dihapus dari Appwrite.",async()=>{try{await appwriteRequest("deleteProduct",{rowId:id});app.products=app.products.filter(p=>p.id!==id);recordHistory("Hapus menu",id);renderAll();showToast("Menu dihapus.")}catch(err){showToast("Gagal menghapus menu: "+err.message)}})}
 
 /* 40. JAVASCRIPT: CATEGORY CRUD */
 function openCategoryDialog(){document.getElementById("categoryForm").reset();document.getElementById("editCategoryId").value="";document.getElementById("categoryDialogTitle").textContent="Tambah Kategori";document.getElementById("categoryDialog").classList.add("open")}
@@ -848,7 +878,6 @@ function deleteCategory(id){const c=app.categories.find(x=>x.id===id);if(!c)retu
 /* 41. JAVASCRIPT: SEARCH EVENTS */
 document.getElementById("dashboardSearch").addEventListener("input",renderDashboardMenu);document.getElementById("dashboardCategory").addEventListener("change",renderDashboardMenu);document.getElementById("dashboardStatus").addEventListener("change",renderDashboardMenu);document.getElementById("menuPageSearch").addEventListener("input",renderManageMenu);document.getElementById("categorySearch").addEventListener("input",renderCategories);document.getElementById("availableSearch").addEventListener("input",renderStatusPages);document.getElementById("soldSearch").addEventListener("input",renderStatusPages);
 
-  
 /* 42. JAVASCRIPT: DATE PILL AND THEME SWITCH */
 function refreshDateCard(){const now=new Date();document.getElementById("dateFull").textContent=new Intl.DateTimeFormat("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(now)}
 document.getElementById("dateButton").onclick=()=>{refreshDateCard();document.getElementById("dateCard").classList.toggle("open")};
@@ -1171,7 +1200,25 @@ async function uploadPhotoDataUrl(dataUrl,menuName){
  const fileName=(menuName||"foto-menu").replace(/[^a-zA-Z0-9_-]/g,"_")+"-"+Date.now();
  const result=await appwriteRequest("uploadImage",{fileBase64:match[2],fileType:match[1],fileName});
  return result.url;
-}
+  }
+
+/* PENGATURAN, HPP, CATATAN, RIWAYAT - tersimpan di browser admin */
+const CHEFANA_EXTRA_KEY='ala_chefana_extra_v1';
+function extraData(){try{return JSON.parse(localStorage.getItem(CHEFANA_EXTRA_KEY)||'{}')}catch{return {}}}
+function saveExtra(d){localStorage.setItem(CHEFANA_EXTRA_KEY,JSON.stringify(d))}
+function recordHistory(action,detail){const d=extraData();d.history=d.history||[];d.history.unshift({at:new Date().toLocaleString('id-ID'),action,detail});d.history=d.history.slice(0,300);saveExtra(d)}
+function loadExtraSettings(){const d=extraData(),s=d.shop||{},c=d.customer||{};[['setShopName',s.name],['setWhatsApp',s.whatsapp],['setAddress',s.address],['setMaps',s.maps],['setInstagram',s.instagram],['setSocial',s.social],['setWelcome',c.welcome],['setAnnouncement',c.announcement]].forEach(([id,v])=>{const el=document.getElementById(id);if(el&&v!==undefined)el.value=v});const sold=document.getElementById('setShowSold');if(sold)sold.checked=c.showSold!==false;if(d.qris){const img=document.getElementById('qrisPreview');img.src=d.qris;img.style.display='block';document.getElementById('qrisEmpty').style.display='none'}renderHPP();renderNotes();renderHistory()}
+function saveShopSettings(){const d=extraData();d.shop={name:setShopName.value,whatsapp:setWhatsApp.value,address:setAddress.value,maps:setMaps.value,instagram:setInstagram.value,social:setSocial.value};saveExtra(d);recordHistory('Pengaturan toko','Informasi toko diperbarui');showToast('Pengaturan toko tersimpan di browser ini.')}
+function saveCustomerSettings(){const d=extraData();d.customer={welcome:setWelcome.value,announcement:setAnnouncement.value,showSold:setShowSold.checked};saveExtra(d);recordHistory('Pengaturan customer','Teks dan tampilan customer diperbarui');showToast('Pengaturan customer tersimpan di browser ini.')}
+function previewQrisUpload(){const f=document.getElementById('qrisFile').files&&document.getElementById('qrisFile').files[0];if(!f)return;if(!f.type.startsWith('image/')){showToast('File harus berupa gambar.');return}const r=new FileReader();r.onload=()=>{const img=document.getElementById('qrisPreview');img.src=r.result;img.style.display='block';document.getElementById('qrisEmpty').style.display='none'};r.readAsDataURL(f)}
+function saveQrisImage(){const f=document.getElementById('qrisFile').files&&document.getElementById('qrisFile').files[0];if(!f){showToast('Pilih foto QRIS terlebih dahulu.');return}if(!f.type.startsWith('image/')){showToast('File harus berupa gambar.');return}const r=new FileReader();r.onload=()=>{const d=extraData();d.qris=r.result;saveExtra(d);const img=document.getElementById('qrisPreview');img.src=r.result;img.style.display='block';document.getElementById('qrisEmpty').style.display='none';recordHistory('QRIS','Foto QRIS diganti');showToast('Foto QRIS tersimpan di browser ini.')};r.readAsDataURL(f)}
+function calculateHPP(save){const name=hppName.value.trim()||'Produk tanpa nama',total=(+hppMaterial.value||0)+(+hppPack.value||0)+(+hppOther.value||0),qty=Math.max(1,+hppYield.value||1),unit=Math.ceil(total/qty),sell=+hppSell.value||0;hppResult.textContent=`Total biaya: Rp ${money(total)} · HPP per porsi: Rp ${money(unit)} · Perkiraan laba: Rp ${money(sell-unit)}`;if(save){const d=extraData();d.hpp=d.hpp||[];d.hpp.unshift({name,total,qty,unit,sell,at:new Date().toLocaleString('id-ID')});saveExtra(d);recordHistory('Kalkulator HPP',`Menyimpan HPP ${name}`);renderHPP();showToast('Perhitungan HPP disimpan.')}}
+function renderHPP(){const a=extraData().hpp||[];const el=document.getElementById('hppSavedList');if(el)el.innerHTML=a.length?a.map(x=>`<div class="category-row"><div style="flex:1"><b>${safeText(x.name)}</b><div style="font-size:11px">HPP/porsi Rp ${money(x.unit)} · Harga jual Rp ${money(x.sell)}</div><small>${safeText(x.at)}</small></div></div>`).join():emptyHTML('Belum ada HPP tersimpan','Hitung HPP produk untuk menyimpan hasilnya.')}
+function saveNote(){const t=noteInput.value.trim();if(!t){showToast('Catatan masih kosong.');return}const d=extraData();d.notes=d.notes||[];d.notes.unshift({text:t,at:new Date().toLocaleString('id-ID')});saveExtra(d);noteInput.value='';recordHistory('Catatan','Menambahkan catatan');renderNotes();showToast('Catatan tersimpan.')}
+function renderNotes(){const a=extraData().notes||[],el=document.getElementById('notesList');if(el)el.innerHTML=a.length?a.map((x,i)=>`<div class="category-row"><div style="flex:1;white-space:pre-wrap">${safeText(x.text)}<div><small>${safeText(x.at)}</small></div></div><button class="icon-btn delete" onclick="deleteNote(${i})"><i data-lucide="trash-2"></i></button></div>`).join():emptyHTML('Belum ada catatan','Catatan yang kamu simpan akan muncul di sini.');refreshIcons()}
+function deleteNote(i){const d=extraData();d.notes=(d.notes||[]).filter((_,n)=>n!==i);saveExtra(d);recordHistory('Catatan','Menghapus catatan');renderNotes()}
+function renderHistory(){const a=extraData().history||[],el=document.getElementById('historyList');if(el)el.innerHTML=a.length?a.map(x=>`<div class="category-row"><div><b>${safeText(x.action)}</b><div style="font-size:11px">${safeText(x.detail)}</div><small>${safeText(x.at)}</small></div></div>`).join():emptyHTML('Belum ada riwayat','Perubahan yang dicatat akan muncul di sini.')}
+
 /* 43. JAVASCRIPT: INITIALIZATION */
 // Pastikan fungsi yang dipanggil dari onclick HTML tersedia secara global.
 window.openCategoryDialog = openCategoryDialog;
@@ -1193,10 +1240,9 @@ loadAppData();applyTheme();
  try{
   const [productsResult,categoriesResult]=await Promise.all([appwriteRequest("listProducts"),appwriteRequest("listCategories")]);
   app.products=(productsResult.rows||[]).map(normalizeProduct);app.categories=(categoriesResult.rows||[]).map(normalizeCategory);
-  renderAll();refreshIcons();showToast("Data Appwrite berhasil dimuat.");
+  renderAll();loadExtraSettings();refreshIcons();showToast("Data Appwrite berhasil dimuat.");
  }catch(err){renderAll();showToast("Koneksi Appwrite gagal: "+err.message);console.error("Appwrite init error",err);}
 })();
 </script>
 </body>
 </html>        
-
